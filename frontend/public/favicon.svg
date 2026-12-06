@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="ep-bg" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#635BFF" />
+      <stop offset="100%" stop-color="#3730A3" />
+    </linearGradient>
+    <linearGradient id="ep-wing-lower" x1="18" y1="12" x2="26" y2="31" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF2FF" />
+      <stop offset="100%" stop-color="#C7D2FE" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#ep-bg)" />
+  <rect x="1.5" y="1.5" width="37" height="37" rx="10.5" stroke="#FFFFFF" stroke-opacity="0.22" />
+  <!-- Upper Pilot Wing -->
+  <path d="M9.5 19.5L29.5 10.5L17.8 22.2L9.5 19.5Z" fill="#FFFFFF" />
+  <!-- Lower Pilot Wing -->
+  <path d="M29.5 10.5L20.5 30.5L17.8 22.2L29.5 10.5Z" fill="url(#ep-wing-lower)" />
+  <!-- Precision Flight Fold -->
+  <path d="M17.8 22.2L29.5 10.5L19.4 23.6L17.8 22.2Z" fill="#A5B4FC" fill-opacity="0.45" />
+  <!-- AI North Star Glint -->
+  <path
+    d="M11.5 8.2C11.85 10.05 12.95 11.15 14.8 11.5C12.95 11.85 11.85 12.95 11.5 14.8C11.15 12.95 10.05 11.85 8.2 11.5C10.05 11.15 11.15 10.05 11.5 8.2Z"
+    fill="#DDD6FE"
+  />
+</svg>
