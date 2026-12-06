@@ -1,6 +1,9 @@
 import axios from 'axios';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
+const DEFAULT_API_BASE_URL = import.meta.env.PROD
+  ? 'https://edupilot-ai-8saz.onrender.com/api'
+  : '/api';
+const API_BASE_URL = (import.meta.env.VITE_API_URL || DEFAULT_API_BASE_URL).replace(/\/+$/, '');
 
 export const TOKEN_KEY = 'edupilot_token';
 
