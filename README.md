@@ -171,3 +171,15 @@ Document chunks are stored in MongoDB (`documentchunks`):
 
 - **Backend**: Configured for Render (`render.yaml`) or Docker (`backend/Dockerfile`). Set `MONGODB_URI`, `JWT_SECRET`, `FRONTEND_URL`, `AI_PROVIDER`, `AI_API_KEY`, `AI_MODEL`, and `AI_BASE_URL` in your hosting provider's secret environment variables.
 - **Frontend**: Configured for Vercel (`frontend/vercel.json`) and Netlify (`frontend/netlify.toml`) with `VITE_API_URL` pointing to your deployed backend `/api`.
+
+---
+
+## Author Contribution, AI-Assisted Development & Credits
+
+- **Author Contribution ([RanaMuneeb-dev](https://github.com/RanaMuneeb-dev))**: Conceived the EduPilot AI adaptive learning workflow, defined product architecture and UX requirements, provisioned and configured MongoDB Atlas, Groq Cloud API, Render backend deployment, Netlify frontend deployment, verified end-to-end features, and prepared the hackathon submission assets.
+- **AI-Assisted Development Disclosure**: Coding, refactoring, test generation, and visual/media asset preparation (including Devpost thumbnail generation and demo narration/subtitles) were assisted by AI coding tools under direct human supervision, review, and verification.
+- **External Libraries, APIs & Resources Credited**:
+  - **Runtime & Frameworks**: React 19, Vite, Tailwind CSS v4, Express, Mongoose, MongoDB Atlas, Zod, TanStack React Query, Recharts, Framer Motion, Lucide Icons
+  - **Document Parsing**: `pdf-parse`, `mammoth`, `jszip`
+  - **AI Inference**: Groq Cloud (`qwen/qwen3.8-27b`) via OpenAI-compatible REST API
+  - **Media / Submission Tooling**: `edge-tts` and `ffmpeg` (`imageio-ffmpeg`) for demo narration and subtitles

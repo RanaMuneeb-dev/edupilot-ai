@@ -1,0 +1,126 @@
+1
+00:00:00,000 --> 00:00:05,195
+Welcome to EduPilot AI, an adaptive study engine
+that turns your course materials into a
+
+2
+00:00:05,195 --> 00:00:07,320
+personalized path to exam readiness.
+
+3
+00:00:07,670 --> 00:00:13,122
+Unlike generic chatbots that hallucinate outside
+your syllabus, EduPilot grounds every answer in
+
+4
+00:00:13,122 --> 00:00:15,450
+your own notes and pinpoints weak topics.
+
+5
+00:00:15,800 --> 00:00:21,271
+Students sign in through JWT authentication
+backed by MongoDB Atlas, with strict data
+
+6
+00:00:21,271 --> 00:00:23,910
+isolation and instant Light or Dark mode.
+
+7
+00:00:24,260 --> 00:00:29,875
+On the Dashboard, you see study hours, quiz
+accuracy, topic mastery charts, and Today's
+
+8
+00:00:29,875 --> 00:00:31,940
+adaptive study plan at a glance.
+
+9
+00:00:32,290 --> 00:00:39,031
+Upload PDFs, PowerPoint slides, Word files, or
+Markdown notes. Our parser extracts text page by
+
+10
+00:00:39,031 --> 00:00:41,940
+page, indexes chunks, and detects topics.
+
+11
+00:00:42,290 --> 00:00:48,109
+The AI Tutor runs on Groq Cloud. Retrieval pulls
+your matching passages, answers with verified
+
+12
+00:00:48,109 --> 00:00:51,390
+page citations, and supports one-click study
+actions.
+
+13
+00:00:51,740 --> 00:00:57,574
+In Quizzes, generate MCQs or short-answer tests
+by document, topic, difficulty, and timer to
+
+14
+00:00:57,574 --> 00:00:59,730
+challenge your real understanding.
+
+15
+00:01:00,080 --> 00:01:05,030
+Take interactive assessments with instant
+grading, page-cited explanations, and an Explain
+
+16
+00:01:05,030 --> 00:01:07,450
+My Mistake shortcut right into the AI Tutor.
+
+17
+00:01:07,800 --> 00:01:12,947
+Each quiz updates our Adaptive Mastery Engine,
+blending seventy percent recent accuracy with
+
+18
+00:01:12,947 --> 00:01:14,570
+thirty percent prior mastery.
+
+19
+00:01:14,920 --> 00:01:19,865
+Topics rank from Foundation to Strong Revision,
+automatically surfacing weak concepts and
+
+20
+00:01:19,865 --> 00:01:22,310
+recommending your highest-impact next steps.
+
+21
+00:01:22,660 --> 00:01:28,597
+Spaced Flashcards power active recall — generate
+AI decks, flip cards, and schedule reviews based
+
+22
+00:01:28,597 --> 00:01:29,760
+on your confidence.
+
+23
+00:01:30,110 --> 00:01:35,063
+The Study Planner turns recommendations into
+prioritized daily tasks, keeping your exam
+
+24
+00:01:35,063 --> 00:01:37,170
+preparation structured and trackable.
+
+25
+00:01:37,520 --> 00:01:42,552
+Learning Analytics charts your quiz trends,
+study time, and mastery progress across
+
+26
+00:01:42,552 --> 00:01:45,220
+seven-day, thirty-day, and all-time windows.
+
+27
+00:01:45,570 --> 00:01:52,020
+Built with React, TypeScript, Express, MongoDB
+Atlas, and Groq — EduPilot AI helps students
+
+28
+00:01:52,020 --> 00:01:54,430
+study smarter and ace their exams.
