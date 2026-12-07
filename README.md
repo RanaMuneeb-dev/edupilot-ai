@@ -176,9 +176,9 @@ Document chunks are stored in MongoDB (`documentchunks`):
 
 ## Author Contribution, AI-Assisted Development & Credits
 
-- **Author Contribution ([RanaMuneeb-dev](https://github.com/RanaMuneeb-dev))**: Conceived the EduPilot AI adaptive learning workflow, defined product architecture and UX requirements, provisioned and configured MongoDB Atlas, Groq Cloud API, Render backend deployment, Netlify frontend deployment, verified end-to-end features, and prepared the hackathon submission assets.
-- **AI-Assisted Development Disclosure**: Coding, refactoring, test generation, and visual/media asset preparation (including Devpost thumbnail generation and demo narration/subtitles) were assisted by AI coding tools under direct human supervision, review, and verification.
-- **External Libraries, APIs & Resources Credited**:
+- **Author Contribution ([RanaMuneeb-dev](https://github.com/RanaMuneeb-dev))**: I led the entire **EduPilot AI** project from ideation to production deployment — defining the adaptive learning workflow, system architecture, data models, REST API structure, RAG citation-grounding rules, and adaptive mastery heuristic (`0.7 × Recent + 0.3 × Previous`). I directed and integrated the React + TypeScript frontend and Express + MongoDB Atlas backend, engineered multi-format document support (`.pdf`, `.pptx`, `.docx`, `.txt`, `.md`), provisioned and debugged MongoDB Atlas SRV connectivity, integrated Groq Cloud (`qwen/qwen3.8-27b`) inference, configured Render backend and Netlify frontend deployments, verified automated tests and live user flows, and created the final hackathon demo materials.
+- **AI-Assisted Development Disclosure:** AI coding assistants were used as productivity tools for boilerplate scaffolding, repetitive refactoring, test-case drafting, and media-script formatting — with all architecture decisions, integrations, debugging, and final code reviewed, tested, and verified by me.
+- **External Libraries, APIs & Resources Credited:**
   - **Runtime & Frameworks**: React 19, Vite, Tailwind CSS v4, Express, Mongoose, MongoDB Atlas, Zod, TanStack React Query, Recharts, Framer Motion, Lucide Icons
   - **Document Parsing**: `pdf-parse`, `mammoth`, `jszip`
   - **AI Inference**: Groq Cloud (`qwen/qwen3.8-27b`) via OpenAI-compatible REST API
